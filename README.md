@@ -44,22 +44,18 @@ I enjoy building **backend-heavy, scalable, and human-centric web applications**
 🔹 **Collaborative Study Planner**  
 👉 Real-time collaborative platform for students  
 **Tech:** React, Node.js, Express, Socket.IO, MongoDB  
-🔗 https://github.com/rajveersinghpanwar/study-planner
+🔗 https://github.com/Rajveersingh0055/studio
 
 🔹 **AI-Powered Recipe Generator**  
 👉 Generates context-aware recipes using LLMs  
 **Tech:** React, Node.js, MongoDB, OpenAI API  
-🔗 https://github.com/rajveersinghpanwar/ai-recipe-generator
+🔗 https://github.com/Rajveersingh0055/recipeApp
 
 🔹 **Job Portal Platform**  
 👉 Role-based job portal with secure authentication  
 **Tech:** React, Node.js, Express, MongoDB, JWT  
-🔗 https://github.com/rajveersinghpanwar/job-portal
+🔗 https://github.com/Rajveersingh0055/JobPortal
 
-🔹 **Task Manager**  
-👉 Simple file-based task manager  
-**Tech:** Node.js, Express  
-🔗 https://github.com/rajveersinghpanwar/task-manager
 
 🔹 **More Projects →**  
 🔗 https://github.com/rajveersinghpanwar?tab=repositories
@@ -81,3 +77,4 @@ I enjoy building **backend-heavy, scalable, and human-centric web applications**
 ---
 
 ⭐ If you like my work, consider starring my repositories!
+
