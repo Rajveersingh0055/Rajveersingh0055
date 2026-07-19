@@ -1,69 +1,111 @@
-<h1 align="center">Hi 👋, I'm Rajveer Singh Panwar</h1>
-<h3 align="center">Full Stack Developer | MERN Stack | Backend Enthusiast | AI Explorer</h3>
+<div align="center">
 
-<p align="center">
-Building scalable web applications with modern JavaScript technologies.
-</p>
+# Hi 👋 I'm Rajveer Singh Panwar
+
+### 🚀 Full Stack Developer • MERN Stack • Backend Engineer • AI Explorer
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1200&color=00C2FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MERN+Stack+Developer;Backend+Engineering+Enthusiast;Open+Source+Learner;Building+Scalable+Web+Applications" />
+
+<br>
+
+<a href="https://github.com/Rajveersingh0055">
+<img src="https://img.shields.io/github/followers/Rajveersingh0055?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/rajveer-singh-panwar-81bb70208/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=Rajveersingh0055&style=for-the-badge&color=blue"/>
+
+</div>
 
 ---
 
-## 🚀 About Me
+# 👨‍💻 About Me
 
-- 🎓 B.Tech in Artificial Intelligence & Data Science (2026)
-- 💻 Full Stack Developer specializing in the MERN Stack
-- 🌱 Currently learning **Advanced Node.js, System Design & DSA in JavaScript**
-- 🤖 Exploring **LLM & OpenAI API integrations**
-- 🔨 Passionate about building backend-heavy, scalable applications
-- 💼 Open to **Software Engineer, Full Stack Developer, Backend Developer & Internship roles**
-- 📍 Rajasthan, India
+💻 Full Stack Developer passionate about building scalable web applications.
+
+🚀 Backend Developer who enjoys designing APIs, databases and real-time systems.
+
+🤖 Exploring AI integrations using OpenAI APIs.
+
+🎯 Looking for
+
+- Software Engineer
+- Backend Developer
+- Full Stack Developer
+- SDE-1 Opportunities
 
 ---
 
-## 🛠 Tech Stack
+# 🏆 Highlights
+
+✅ Software Engineering Intern
+
+✅ 450+ DSA Problems Solved
+
+✅ Research Paper Presenter (ICESSU-2026)
+
+✅ Built Multiple MERN Applications
+
+✅ Passionate about Backend Architecture
+
+---
+
+# 🚀 Tech Stack
 
 ### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=js,cpp,postgres,mysql" />
+
+<img src="https://skillicons.dev/icons?i=js,cpp,ts,python"/>
+
 </p>
 
 ### Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite" />
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind"/>
+
 </p>
 
 ### Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase" />
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres"/>
+
 </p>
 
 ### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode" />
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode"/>
+
 </p>
 
 ---
 
 # 🚀 Featured Projects
 
-### 📚 Collaborative Study Planner
+## 📚 Collaborative Study Planner
 
-A real-time collaborative learning platform where students can manage tasks, communicate, and organize study sessions.
+> Real-time collaboration platform for students.
 
-**Features**
+✨ Features
 
-- Real-time collaboration
-- Authentication
-- Task Management
-- Live Updates using Socket.IO
-- Responsive UI
+- Live Collaboration
+- Shared Task Management
+- Socket.IO
+- Secure Authentication
+- Responsive Dashboard
 
-**Tech Stack**
+**Stack**
 
-React • Node.js • Express • MongoDB • Socket.IO
+React • Next.js • Node.js • Express • MongoDB • Socket.IO
 
 🔗 Repository
 
@@ -71,49 +113,41 @@ https://github.com/Rajveersingh0055/studio
 
 ---
 
-### 🍳 AI Recipe Generator
+## 🤖 AI Recipe Generator
 
-Generate personalized recipes using Large Language Models and OpenAI APIs.
+Generate intelligent recipes using AI.
 
-**Features**
+✨ Features
 
-- AI-powered recipe generation
-- Ingredient-based search
-- Responsive design
-- User-friendly interface
+- OpenAI API
+- Smart Suggestions
+- Responsive UI
+- REST APIs
 
-**Tech Stack**
-
-React • Node.js • MongoDB • OpenAI API
-
-🔗 Repository
+🔗
 
 https://github.com/Rajveersingh0055/recipeApp
 
 ---
 
-### 💼 Job Portal Platform
+## 💼 Job Portal
 
-A secure job portal supporting role-based authentication for recruiters and candidates.
+Role-based recruitment platform.
 
-**Features**
+✨ Features
 
 - JWT Authentication
-- Role-based Access
-- Job Management
-- User Dashboard
+- Employer Dashboard
+- Candidate Dashboard
+- CRUD APIs
 
-**Tech Stack**
-
-React • Node.js • Express • MongoDB • JWT
-
-🔗 Repository
+🔗
 
 https://github.com/Rajveersingh0055/JobPortal
 
 ---
 
-## 📈 GitHub Stats
+# 📈 GitHub Analytics
 
 <p align="center">
 
@@ -129,36 +163,54 @@ https://github.com/Rajveersingh0055/JobPortal
 
 </p>
 
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rajveersingh0055&theme=react-dark"/>
+
+</p>
+
 ---
 
-## 🌐 Connect with Me
+# 🌟 What I'm Learning
+
+🧠 System Design
+
+☁️ AWS
+
+🐳 Docker
+
+⚡ PostgreSQL
+
+🔐 Authentication Systems
+
+🤖 AI APIs
+
+---
+
+# 📫 Let's Connect
 
 <p align="left">
 
+<a href="mailto:rajveersinghop0055@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
 <a href="https://www.linkedin.com/in/rajveer-singh-panwar-81bb70208/">
-<img src="https://skillicons.dev/icons?i=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <a href="https://github.com/Rajveersingh0055">
-<img src="https://skillicons.dev/icons?i=github" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
 </p>
 
 ---
 
-## 🎯 2026 Goals
+<div align="center">
 
-- ✅ Solve 500+ DSA problems
-- 🚀 Master Backend Development
-- 🤖 Build AI-powered SaaS applications
-- ☁️ Learn AWS & Docker in depth
-- 💼 Land a Full Stack Software Engineer role
+## 💬 "I enjoy solving real-world problems through clean, scalable software."
 
----
+### ⭐ If you like my work, consider starring my repositories!
 
-<p align="center">
-
-⭐ If you like my work, consider giving a star to my repositories!
-
-</p>
+</div>
