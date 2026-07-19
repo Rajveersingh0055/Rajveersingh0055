@@ -1,81 +1,164 @@
-# Hi there, I'm Rajveer 👋
+<h1 align="center">Hi 👋, I'm Rajveer Singh Panwar</h1>
+<h3 align="center">Full Stack Developer | MERN Stack | Backend Enthusiast | AI Explorer</h3>
 
-I'm a **Full Stack Web Developer & AI-focused Engineer** from India 🇮🇳  
-I enjoy building **backend-heavy, scalable, and human-centric web applications**.
-
-- 🔭 Currently building: **Collaborative Study Planner**
-- 🌱 Learning: **DSA in JavaScript**, advanced **Node.js & backend systems**
-- 🤖 Exploring: **AI integrations using OpenAI APIs**
-- 💼 Actively looking for **internship / entry-level roles**
-- ⚡ Fun fact: I love turning real-world problems into clean, usable web tools
+<p align="center">
+Building scalable web applications with modern JavaScript technologies.
+</p>
 
 ---
 
-## 🚀 Technologies & Tools
+## 🚀 About Me
 
-### 🧠 Languages
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat)
-![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white&style=flat)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=mysql&logoColor=white&style=flat)
-
-### 🎨 Frontend
-![HTML](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white&style=flat)
-![CSS](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white&style=flat)
-![React](https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB&style=flat)
-![Tailwind](https://img.shields.io/badge/-TailwindCSS-38B2AC?logo=tailwind-css&logoColor=white&style=flat)
-
-### 🛠 Backend & Databases
-![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white&style=flat)
-![Express](https://img.shields.io/badge/-Express-000000?logo=express&logoColor=white&style=flat)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white&style=flat)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat)
-
-### ⚙️ Tools & DevOps
-![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=flat)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white&style=flat)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white&style=flat)
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?logo=postman&logoColor=white&style=flat)
-![VS Code](https://img.shields.io/badge/-VSCode-007ACC?logo=visual-studio-code&logoColor=white&style=flat)
+- 🎓 B.Tech in Artificial Intelligence & Data Science (2026)
+- 💻 Full Stack Developer specializing in the MERN Stack
+- 🌱 Currently learning **Advanced Node.js, System Design & DSA in JavaScript**
+- 🤖 Exploring **LLM & OpenAI API integrations**
+- 🔨 Passionate about building backend-heavy, scalable applications
+- 💼 Open to **Software Engineer, Full Stack Developer, Backend Developer & Internship roles**
+- 📍 Rajasthan, India
 
 ---
 
-## 🛠️ Projects
+## 🛠 Tech Stack
 
-🔹 **Collaborative Study Planner**  
-👉 Real-time collaborative platform for students  
-**Tech:** React, Node.js, Express, Socket.IO, MongoDB  
-🔗 https://github.com/Rajveersingh0055/studio
+### Languages
 
-🔹 **AI-Powered Recipe Generator**  
-👉 Generates context-aware recipes using LLMs  
-**Tech:** React, Node.js, MongoDB, OpenAI API  
-🔗 https://github.com/Rajveersingh0055/recipeApp
+<p>
+<img src="https://skillicons.dev/icons?i=js,cpp,postgres,mysql" />
+</p>
 
-🔹 **Job Portal Platform**  
-👉 Role-based job portal with secure authentication  
-**Tech:** React, Node.js, Express, MongoDB, JWT  
-🔗 https://github.com/Rajveersingh0055/JobPortal
+### Frontend
 
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite" />
+</p>
 
-🔹 **More Projects →**  
-🔗 https://github.com/Rajveersingh0055?tab=repositories
+### Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase" />
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode" />
+</p>
+
+---
+
+# 🚀 Featured Projects
+
+### 📚 Collaborative Study Planner
+
+A real-time collaborative learning platform where students can manage tasks, communicate, and organize study sessions.
+
+**Features**
+
+- Real-time collaboration
+- Authentication
+- Task Management
+- Live Updates using Socket.IO
+- Responsive UI
+
+**Tech Stack**
+
+React • Node.js • Express • MongoDB • Socket.IO
+
+🔗 Repository
+
+https://github.com/Rajveersingh0055/studio
+
+---
+
+### 🍳 AI Recipe Generator
+
+Generate personalized recipes using Large Language Models and OpenAI APIs.
+
+**Features**
+
+- AI-powered recipe generation
+- Ingredient-based search
+- Responsive design
+- User-friendly interface
+
+**Tech Stack**
+
+React • Node.js • MongoDB • OpenAI API
+
+🔗 Repository
+
+https://github.com/Rajveersingh0055/recipeApp
+
+---
+
+### 💼 Job Portal Platform
+
+A secure job portal supporting role-based authentication for recruiters and candidates.
+
+**Features**
+
+- JWT Authentication
+- Role-based Access
+- Job Management
+- User Dashboard
+
+**Tech Stack**
+
+React • Node.js • Express • MongoDB • JWT
+
+🔗 Repository
+
+https://github.com/Rajveersingh0055/JobPortal
 
 ---
 
 ## 📈 GitHub Stats
 
-![Rajveer's GitHub stats](https://github-readme-stats.vercel.app/api?username=rajveersinghpanwar&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rajveersinghpanwar&layout=compact&theme=tokyonight)
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Rajveersingh0055&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rajveersingh0055&layout=compact&theme=tokyonight"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=Rajveersingh0055&theme=tokyonight"/>
+
+</p>
 
 ---
 
-## 🤝 Let's Connect!
+## 🌐 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajveer-singh-panwar-81bb70208/)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/Rajveersingh0055)
+<p align="left">
+
+<a href="https://www.linkedin.com/in/rajveer-singh-panwar-81bb70208/">
+<img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+
+<a href="https://github.com/Rajveersingh0055">
+<img src="https://skillicons.dev/icons?i=github" />
+</a>
+
+</p>
 
 ---
 
-⭐ If you like my work, consider starring my repositories!
+## 🎯 2026 Goals
 
+- ✅ Solve 500+ DSA problems
+- 🚀 Master Backend Development
+- 🤖 Build AI-powered SaaS applications
+- ☁️ Learn AWS & Docker in depth
+- 💼 Land a Full Stack Software Engineer role
 
+---
+
+<p align="center">
+
+⭐ If you like my work, consider giving a star to my repositories!
+
+</p>
